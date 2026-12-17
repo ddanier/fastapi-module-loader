@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/team23/fastapi-module-loading"
+Repository = "https://github.com/ddanier/fastapi-module-loading"
 
 [dependency-groups]
 dev = [
